@@ -1,0 +1,9 @@
+{
+  "name": "snap-intro-section",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive intro section with click-controlled dropdown navigation",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

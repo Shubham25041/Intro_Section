@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Snap makes remote work simple with tools for planning, reminders and collaboration." />
+    <title>Snap — Make remote work</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo-link" href="#home" aria-label="Snap home">
+        <img class="logo" src="./assets/images/logo.svg" alt="snap's logo" />
+      </a>
+
+      <button class="open-menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <svg viewBox="0 0 32 24" aria-hidden="true" focusable="false">
+          <path d="M1 2h30M1 12h30M1 22h30" />
+        </svg>
+      </button>
+
+      <div class="overlay" aria-hidden="true"></div>
+
+      <nav class="main-nav" id="primary-navigation" aria-label="Primary navigation">
+        <button class="close-menu" type="button" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="m3 3 18 18M21 3 3 21" />
+          </svg>
+        </button>
+
+        <ul class="nav-list">
+          <li class="nav-link" data-dropdown="features">
+            <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="features-dropdown">
+              Features
+              <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="m1 1 5 5 5-5" /></svg>
+            </button>
+            <ul class="dropdown-list" id="features-dropdown">
+              <li class="dropdown-link">
+                <a href="#todo-list" aria-label="todo-list">
+                  <img src="./assets/images/icon-todo.svg" alt="" />
+                  <span>Todo List</span>
+                </a>
+              </li>
+              <li class="dropdown-link">
+                <a href="#calendar">
+                  <img src="./assets/images/icon-calendar.svg" alt="" />
+                  <span>Calendar</span>
+                </a>
+              </li>
+              <li class="dropdown-link">
+                <a href="#reminders">
+                  <img src="./assets/images/icon-reminders.svg" alt="" />
+                  <span>Reminders</span>
+                </a>
+              </li>
+              <li class="dropdown-link">
+                <a href="#planning">
+                  <img src="./assets/images/icon-planning.svg" alt="" />
+                  <span>Planning</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="nav-link" data-dropdown="company">
+            <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="company-dropdown">
+              Company
+              <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="m1 1 5 5 5-5" /></svg>
+            </button>
+            <ul class="dropdown-list company-dropdown" id="company-dropdown">
+              <li class="dropdown-link"><a href="#history">History</a></li>
+              <li class="dropdown-link"><a href="#team">Our Team</a></li>
+              <li class="dropdown-link"><a href="#blog">Blog</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-link simple-link"><a href="#careers">Careers</a></li>
+          <li class="nav-link simple-link"><a href="#about">About</a></li>
+        </ul>
+
+        <div class="registration">
+          <button type="button" class="login-button">Login</button>
+          <button type="button" class="register-button">Register</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <section class="text-content" aria-labelledby="hero-title">
+        <h1 id="hero-title">Make remote work</h1>
+        <p>Get your team in sync, no matter your location. Streamline processes, create team rituals, and watch productivity soar.</p>
+        <a class="learn-more" href="#about">Learn More</a>
+
+        <div class="clients" aria-label="Our clients">
+          <img src="./assets/images/client-databiz.svg" alt="Databiz" />
+          <img src="./assets/images/client-audiophile.svg" alt="Audiophile" />
+          <img src="./assets/images/client-meet.svg" alt="Meet" />
+          <img src="./assets/images/client-maker.svg" alt="Maker" />
+        </div>
+      </section>
+
+      <div class="hero-visual">
+        <picture>
+          <source media="(min-width: 768px)" srcset="./assets/images/image-hero-desktop.png" />
+          <img src="./assets/images/image-hero-mobile.png" alt="A person working on a laptop surrounded by colorful geometric shapes" />
+        </picture>
+      </div>
+    </main>
+
+    <footer class="attribution">
+      Challenge by <a href="https://crio.do" target="_blank" rel="noopener noreferrer">Crio.do</a>. Coded by <a href="#home">Shubham</a>.
+    </footer>
+  </body>
+</html>
